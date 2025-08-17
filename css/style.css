@@ -1,0 +1,128 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  height: 100vh;
+}
+
+.contenedor {
+  display: flex;
+  height: 100vh;
+}
+
+.barra-lateral {
+  width: 30%;
+  background-color: #f4f4f4;
+  display: flex;
+  flex-direction: column;
+}
+
+.estado-usuario {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px;
+  border-bottom: 1px solid #ccc;
+}
+
+.info-usuario {
+  display: flex;
+  align-items: center;
+}
+
+.info-usuario img {
+  width: 50px;
+  border-radius: 50%;
+  margin-right: 10px;
+}
+
+.nombre-usuario {
+  font-weight: bold;
+  font-size: 1em;
+}
+
+.iconos-usuario i {
+  margin-left: 15px;
+  font-size: 1.5em;
+  cursor: pointer;
+  color: #555;
+  transition: color 0.3s ease;
+}
+
+.iconos-usuario i:hover {
+  color: #4caf50;
+}
+
+.nuevo-chat {
+  padding: 40px 10px;
+  display: flex;
+  justify-content: center;
+  border-bottom: 1px solid #ccc;
+}
+
+.nuevo-chat button {
+  padding: 20px 100px;
+  font-size: 1em;
+  border: none;
+  border-radius: 5px;
+  background-color: #4caf50;
+  color: white;
+  cursor: pointer;
+}
+
+.contactos {
+  flex: 1;
+  display: grid;
+  grid-template-rows: repeat(8, 1fr);
+  overflow-y: auto;
+  padding: 0;
+}
+
+.contacto {
+  display: flex;
+  align-items: center;
+  padding: 0 10px;
+  border-bottom: 1px solid #ccc;
+}
+
+
+.contacto img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  margin-right: 10px;
+}
+
+.info-contacto .nombre {
+  font-weight: bold;
+}
+
+.info-contacto .ultimo-mensaje {
+  font-size: 0.9em;
+  color: #666;
+}
+
+.seccion-principal {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: white;
+}
+
+.contenido-principal {
+  text-align: center;
+  max-width: 500px;
+  padding: 0 20px;
+}
+
+.logo {
+  width: 400px;
+  margin-bottom: 20px;
+  max-width: 100%;
+  height: auto;
+}
